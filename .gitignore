@@ -1,0 +1,10 @@
+/.vendor
+/.idea
+/.vscode
+/.history
+/.env
+/.env.local
+/.env.*.local
+/.phpunit
+/.buildkite
+
